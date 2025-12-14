@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohd Rahil | Data Analyst Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass:hover {
+            border-color: #64FFDA;
+            transform: translateY(-5px);
+        }
+        .skill-tag {
+            background: rgba(100, 255, 218, 0.1);
+            color: #64FFDA;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-family: monospace;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0a192f',
+                        lightNavy: '#112240',
+                        teal: '#64FFDA',
+                        slate: '#8892b0',
+                        lightSlate: '#a8b2d1',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-navy text-slate antialiased selection:bg-teal selection:text-navy">
+
+    <nav class="fixed w-full z-50 bg-navy/90 backdrop-blur-md border-b border-lightNavy px-6 py-4 flex justify-between items-center">
+        <div class="text-teal font-bold text-xl tracking-wider">MR.</div>
+        <div class="hidden md:flex space-x-8 text-sm font-mono">
+            <a href="#about" class="hover:text-teal transition">About</a>
+            <a href="#experience" class="hover:text-teal transition">Experience</a>
+            <a href="#projects" class="hover:text-teal transition">Projects</a>
+            <a href="#certifications" class="hover:text-teal transition">Certs</a>
+            <a href="#contact" class="hover:text-teal transition">Contact</a>
+        </div>
+        <div class="flex gap-4 text-xl">
+            <a href="https://www.linkedin.com/in/mohammadrahil142" target="_blank" class="hover:text-teal"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/rahilshaikh618" target="_blank" class="hover:text-teal"><i class="fab fa-github"></i></a>
+        </div>
+    </nav>
+
+    <section class="min-h-screen flex flex-col justify-center px-6 md:px-24 max-w-6xl mx-auto pt-20">
+        <p class="text-teal font-mono mb-4">Hi, my name is</p>
+        <h1 class="text-5xl md:text-7xl font-bold text-gray-100 mb-4">Mohd Rahil.</h1>
+        <h2 class="text-4xl md:text-6xl font-bold text-slate mb-8">I turn raw data into impact.</h2>
+        <p class="max-w-xl text-lg mb-10 leading-relaxed text-lightSlate">
+            Data Analyst & Bronze Medalist (B.Tech CSE) based in New Delhi. I specialize in building ML pipelines, SQL analytics, and interactive dashboards using Python and Power BI.
+        </p>
+        <div class="flex gap-4">
+            <a href="#projects" class="border border-teal text-teal px-8 py-4 rounded hover:bg-teal/10 transition font-mono">View Projects</a>
+            <a href="mailto:rahilshaikh881@gmail.com" class="bg-teal text-navy px-8 py-4 rounded font-bold hover:bg-teal/80 transition font-mono">Hire Me</a>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 px-6 md:px-24 max-w-4xl mx-auto">
+        <h2 class="flex items-center text-2xl md:text-3xl font-bold text-gray-100 mb-10"><span class="text-teal mr-2">01.</span> Experience</h2>
+        
+        <div class="border-l-2 border-lightNavy ml-3 space-y-10">
+            <div class="relative pl-8">
+                <span class="absolute -left-[9px] top-2 w-4 h-4 rounded-full bg-teal"></span>
+                <h3 class="text-xl font-bold text-gray-100">Industrial Trainee - Data Analytics</h3>
+                <p class="text-teal font-mono text-sm mb-2">NIELIT, Haridwar (Virtual) | May 2024 - July 2024</p>
+                <ul class="list-disc ml-4 space-y-2 text-sm mt-4 marker:text-teal">
+                    [cite_start]<li>Processed <strong>50K+ records</strong> using Python (Pandas, NumPy), improving data cleaning speed by 35%[cite: 4, 5].</li>
+                    [cite_start]<li>Built <strong>LSTM & Regression models</strong> achieving 18% higher accuracy than baseline[cite: 6].</li>
+                    [cite_start]<li>Designed dashboards that reduced reporting time by 40%[cite: 7].</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-10 px-6 md:px-24 max-w-6xl mx-auto">
+        <h2 class="flex items-center text-2xl md:text-3xl font-bold text-gray-100 mb-10"><span class="text-teal mr-2">02.</span> Technical Skills</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+            <div class="glass p-4 rounded">
+                <i class="fab fa-python text-3xl text-teal mb-2"></i>
+                <h3 class="text-gray-100 font-bold">Python</h3>
+                <p class="text-xs text-slate">Pandas, NumPy, Matplotlib</p>
+            </div>
+            <div class="glass p-4 rounded">
+                <i class="fas fa-database text-3xl text-teal mb-2"></i>
+                <h3 class="text-gray-100 font-bold">SQL & DBMS</h3>
+                <p class="text-xs text-slate">Querying & Management</p>
+            </div>
+            <div class="glass p-4 rounded">
+                <i class="fas fa-chart-pie text-3xl text-teal mb-2"></i>
+                <h3 class="text-gray-100 font-bold">Power BI & Excel</h3>
+                <p class="text-xs text-slate">DAX, Pivot Tables</p>
+            </div>
+            <div class="glass p-4 rounded">
+                <i class="fas fa-brain text-3xl text-teal mb-2"></i>
+                <h3 class="text-gray-100 font-bold">Machine Learning</h3>
+                <p class="text-xs text-slate">LSTM, Deep Learning</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 md:px-24 max-w-6xl mx-auto">
+        <h2 class="flex items-center text-2xl md:text-3xl font-bold text-gray-100 mb-10"><span class="text-teal mr-2">03.</span> Featured Projects</h2>
+        
+        <div class="grid gap-10">
+            <div class="glass p-8 rounded-lg">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-2xl font-bold text-gray-100">Stock Price Forecasting (ML & MERN)</h3>
+                    <div class="text-xl text-gray-100">
+                        <a href="#" class="hover:text-teal"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="bg-lightNavy p-4 rounded text-sm mb-4 shadow-lg text-slate">
+                    Processed <strong>1M+ rows</strong> of financial data. Achieved 20% higher accuracy and 15% lower RMSE using LSTM models. [cite_start]Cut training time by 30% via optimized preprocessing[cite: 28, 29].
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">LSTM</span>
+                    <span class="skill-tag">MERN Stack</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-lg">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-2xl font-bold text-gray-100">E-commerce Sales Analysis</h3>
+                    <div class="text-xl text-gray-100">
+                        <a href="https://github.com/rahilshaikh618" class="hover:text-teal"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="bg-lightNavy p-4 rounded text-sm mb-4 shadow-lg text-slate">
+                    Analyzed <strong>10,000+ transactions</strong> using a Python & SQL pipeline. [cite_start]Reduced manual data prep time by 35% and identified key seasonal demand patterns[cite: 24, 25, 26].
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Matplotlib</span>
+                </div>
+            </div>
+
+            <div class="glass p-8 rounded-lg">
+                <div class="flex justify-between items-start mb-4">
+                    <h3 class="text-2xl font-bold text-gray-100">Call Centre Insights Dashboard</h3>
+                    <div class="text-xl text-gray-100">
+                        <a href="#" class="hover:text-teal"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="bg-lightNavy p-4 rounded text-sm mb-4 shadow-lg text-slate">
+                    Automated dashboard for <strong>5,000+ calls</strong>. [cite_start]Reduced manual reporting time by 40% using Pivot Tables and Power Query, contributing to a 15% increase in customer satisfaction[cite: 19, 21, 23].
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <span class="skill-tag">Advanced Excel</span>
+                    <span class="skill-tag">Power Query</span>
+                    <span class="skill-tag">Dashboarding</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="py-20 px-6 md:px-24 max-w-4xl mx-auto">
+        <h2 class="flex items-center text-2xl md:text-3xl font-bold text-gray-100 mb-10"><span class="text-teal mr-2">04.</span> Certifications & Awards</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div class="glass p-6 rounded border-l-4 border-teal">
+                <h4 class="font-bold text-gray-100 text-lg">Bronze Medalist (B.Tech CSE)</h4>
+                <p class="text-sm text-teal font-mono mt-1">Khwaja Moinuddin Chishti Language University</p>
+                [cite_start]<p class="text-xs text-slate mt-2">Secured top rank with 84.66%[cite: 31, 11].</p>
+            </div>
+            
+            <div class="glass p-6 rounded">
+                <h4 class="font-bold text-gray-100">Google Cloud Completion Badge</h4>
+                <p class="text-sm text-teal font-mono mt-1">Data Engineering Journey</p>
+                [cite_start]<p class="text-xs text-slate mt-2">Foundational knowledge in cloud infrastructure[cite: 32].</p>
+            </div>
+
+            <div class="glass p-6 rounded">
+                <h4 class="font-bold text-gray-100">Data Analytics Job Simulation</h4>
+                <p class="text-sm text-teal font-mono mt-1">Deloitte (Aug 2025)</p>
+                [cite_start]<p class="text-xs text-slate mt-2">Practical simulation of data workflows[cite: 35].</p>
+            </div>
+
+            <div class="glass p-6 rounded">
+                <h4 class="font-bold text-gray-100">Python & Excel Macros</h4>
+                <p class="text-sm text-teal font-mono mt-1">Simplilearn</p>
+                [cite_start]<p class="text-xs text-slate mt-2">Specialized training in automation and analysis[cite: 36, 37].</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-10 text-center bg-lightNavy mt-20">
+        <h2 class="text-3xl font-bold text-gray-100 mb-4">Get In Touch</h2>
+        <p class="text-slate mb-8 max-w-lg mx-auto">I am currently open to full-time opportunities in Data Analytics and Machine Learning. Based in New Delhi, open to relocation.</p>
+        
+        <a href="mailto:rahilshaikh881@gmail.com" class="border border-teal text-teal px-6 py-3 rounded font-mono hover:bg-teal/10 transition inline-block mb-8">Say Hello</a>
+
+        <div class="flex justify-center gap-6 text-xl text-slate mb-8">
+            <a href="https://www.linkedin.com/in/mohammadrahil142" target="_blank" class="hover:text-teal transition"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/rahilshaikh618" target="_blank" class="hover:text-teal transition"><i class="fab fa-github"></i></a>
+        </div>
+        <p class="text-xs font-mono text-slate">Built by Mohd Rahil</p>
+    </footer>
+
+</body>
+</html>
